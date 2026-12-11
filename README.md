@@ -4,6 +4,8 @@ A public directory for streaming sites, video archives, channels, and media tool
 
 [Open ScreenAtlas](https://mujtabamisri.github.io/screenatlas/)
 
+![Animated preview of the ScreenAtlas home page and catalog browsing](.github/media/screenatlas-preview.gif)
+
 ## Credits
 
 Site by [Mujtaba Ali Misri](https://github.com/mujtabamisri) · [Instagram](https://www.instagram.com/mjmisricodes/).
