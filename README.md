@@ -2,24 +2,6 @@
 
 A public directory for streaming sites, video archives, channels, and media tools. Search and filter 182 listings, browse 17 Spotlight picks, or save listings to a collection in your browser.
 
-## Run locally
-
-Use Node.js 22.19 or newer.
-
-```sh
-npm ci
-npm run dev
-```
-
-Vite prints the local URL. To build and serve the static production files locally:
-
-```sh
-npm run build
-npm run preview
-```
-
-The output is in `dist/`. For browser checks, install Playwright Chromium with `npx playwright install chromium`, leave the preview running, then run `npm test` in another terminal. Set `TEST_URL` for an alternate preview URL and `CHROME_PATH` to use an installed Chromium binary.
-
 ## Deploy to GitHub Pages
 
 1. Extract the source archive and push its contents to the root of your repository on the `main` branch. Include the hidden `.github` folder.
