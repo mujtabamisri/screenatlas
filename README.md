@@ -1,6 +1,6 @@
 # ScreenAtlas
 
-A public directory for streaming sites, video archives, channels, and media tools. Search and filter 183 listings, browse 17 Spotlight picks, or save listings to a collection in your browser.
+A public directory for streaming sites, video archives, channels, and media tools. Search and filter 1128 listings, browse 17 Spotlight picks, or save listings to a collection in your browser.
 
 [Open ScreenAtlas](https://mujtabamisri.github.io/screenatlas/)
 

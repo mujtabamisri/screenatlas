@@ -85,6 +85,13 @@ function Card({ entry, index, saved, onSave }: { entry: Listing; index: number; 
   </article>;
 }
 
+const legacyListingIds: Record<string, string> = {
+  "daddylive": "daddylive-tv",
+  "rive-torrent-indexes": "rive",
+  "vysetv-torrent-utilities": "vysetv",
+  "seanime": "seanime-torrent-indexes"
+};
+
 function Directory({ savedView, bookmarks, onSave, searchRef }: {
   savedView: boolean; bookmarks: string[]; onSave: (id: string) => void;
   searchRef: React.RefObject<HTMLInputElement | null>;
@@ -234,7 +241,9 @@ function App() {
   const [bookmarks,setBookmarks] = useState<string[]>(() => {
     try {
       const values: unknown = JSON.parse(readStorage('screenatlas-saved-v1','[]'));
-      return Array.isArray(values) ? [...new Set(values.filter(id => catalog.some(entry => entry.id===id)))] : [];
+      return Array.isArray(values) ? [...new Set(values.filter((id): id is string => typeof id === 'string')
+        .map(id => legacyListingIds[id] ?? id)
+        .filter(id => catalog.some(entry => entry.id === id)))] : [];
     } catch { return []; }
   });
   const [intro,setIntro] = useState(() => !readStorage('screenatlas-intro') && !reduced());
